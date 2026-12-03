@@ -145,8 +145,8 @@ window.shareNative = shareNative;
         banner.innerHTML =
             '<div class="cookie-content">' +
             '<h3>Usamos Cookies</h3>' +
-            '<p>Usamos cookies para melhorar sua experiência de navegação e analisar o tráfego do site. ' +
-            'Você pode aceitar ou recusar os cookies não essenciais. ' +
+            '<p>Usamos cookies para melhorar experiência de navegação e analisar o tráfego do site. ' +
+            'Você pode aceitar ou recusar os cookies. ' +
             'Ao clicar em <b>Aceitar</b>, você concorda com nossas ' +
             '<a href="/politicas-de-privacidade/">políticas de privacidade</a></p>' +
             '<div class="cookie-buttons">' +

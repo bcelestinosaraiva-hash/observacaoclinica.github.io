@@ -5,7 +5,16 @@
     <link>https://observacaoclinica.com/</link>
     <description>Informação médica confiável sobre saúde, doenças, nutrição e bem-estar.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Tue, 24 Nov 2026 14:41:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:38:50 GMT</lastBuildDate>
+
+    <item>
+      <title>Por que sonhamos? Sono REM, teorias e pesadelos</title>
+      <link>https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/</link>
+      <description>Por que sonhamos? Entenda o que a ciência sabe sobre os sonhos, o sono REM e os pesadelos noturnos, e quando buscar ajuda profissional de saúde.</description>
+      <category>sono</category>
+      <pubDate>Thu, 03 Dec 2026 12:10:31 GMT</pubDate>
+      <guid>https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/</guid>
+    </item>
 
     <item>
       <title>Como tratar a água em casa para prevenir a cólera</title>
@@ -86,15 +95,6 @@
       <category>sono</category>
       <pubDate>Mon, 09 Nov 2026 04:22:10 GMT</pubDate>
       <guid>https://observacaoclinica.com/sono/como-dormir-rapido/</guid>
-    </item>
-
-    <item>
-      <title>Anazarda Joaquim Antônio</title>
-      <link>https://observacaoclinica.com/equipe/anazarda-joaquim-antonio/</link>
-      <description>Anazarda Joaquim Antônio, Técnica de Enfermagem Geral, editora de conteúdo de saúde.</description>
-      <category>equipe</category>
-      <pubDate>Tue, 03 Nov 2026 11:07:16 GMT</pubDate>
-      <guid>https://observacaoclinica.com/equipe/anazarda-joaquim-antonio/</guid>
     </item>
   </channel>
 </rss>

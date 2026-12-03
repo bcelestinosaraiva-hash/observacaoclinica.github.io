@@ -1166,17 +1166,16 @@ textarea {
 }
 
 .cookie-content p {
-    color: #3d3d3d;
-    font-size: 16px;
+    color: #242323;
+    font-size: 15px;
     line-height: 20px
 }
 
 .cookie-content a {
     color: #041f35;
     font-weight: 400;
-    text-decoration: underline;
     font-size: 15px;
-    line-height: 1.7
+    line-height: 20px
 }
 
 @media (width>=769px) {
