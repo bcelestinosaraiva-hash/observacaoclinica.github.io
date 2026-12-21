@@ -2,7 +2,9 @@
 # Os slugs são idênticos entre /br/ e a raiz, então um único wildcard cobre todos os artigos.
 /br/*  /:splat  301
 /saude-intima/*  /saude-da-mulher/:splat  301
+/saude-az/*  /saude/:splat  301
+/sono/*  /sono-e-descanso/:splat  301
+/doencas-e-condicoes/*  /saude/:splat  301
 /br/saude-mental/habitos-para-dormir-melhor/  /sono-e-descanso/habitos-para-dormir-melhor/  301
 /saude-mental/habitos-para-dormir-melhor/     /sono-e-descanso/habitos-para-dormir-melhor/  301
-/br/saude-mental/convulsao-e-mioclonia-qual-a-diferenca/  /saude/convulsao-e-mioclonia-qual-a-diferenca/  301
-/saude-mental/convulsao-e-mioclonia-qual-a-diferenca/     /saude/convulsao-e-mioclonia-qual-a-diferenca/  301
+/doencas-e-condicoes/convulsao-e-mioclonia-qual-a-diferenca/     /saude/convulsao-e-mioclonia-qual-a-diferenca/  301
