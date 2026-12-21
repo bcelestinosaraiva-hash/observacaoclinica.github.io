@@ -12,51 +12,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/calculadoras/</loc>
-    <lastmod>2026-08-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/calculadoras/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/calculadoras/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/imc-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/calculadoras/como-calcular-indice-de-massa-corporal/</loc>
-    <lastmod>2026-10-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/calculadoras/como-calcular-indice-de-massa-corporal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/calculadoras/como-calcular-indice-de-massa-corporal/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/obesa-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/calculadoras/como-calcular-meu-periodo-fertil/</loc>
-    <lastmod>2026-10-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/calculadoras/como-calcular-meu-periodo-fertil/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/calculadoras/como-calcular-meu-periodo-fertil/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/periodo-fertil-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/calculadoras/como-calcular-o-ciclo-menstrual/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/calculadoras/como-calcular-o-ciclo-menstrual/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/calculadoras/como-calcular-o-ciclo-menstrual/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/calendario-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/calculadoras/idade-gestacional/</loc>
-    <lastmod>2026-10-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/calculadoras/idade-gestacional/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/calculadoras/idade-gestacional/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/ig-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://observacaoclinica.com/contato/</loc>
     <lastmod>2026-11-08</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/contato/"/>
@@ -70,6 +25,15 @@
     <lastmod>2026-08-24</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/correcao-de-conteudos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/correcao-de-conteudos/"/>
+  </url>
+  <url>
+    <loc>https://observacaoclinica.com/dicionario/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/dicionario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/dicionario/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/glossario-1200.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://observacaoclinica.com/equipe/</loc>
@@ -96,145 +60,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/gravidez/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/gravidez/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/gravidez/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/gravidez-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/gravidez/com-quantas-semanas-comecam-contracoes-de-treinamento/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/gravidez/com-quantas-semanas-comecam-contracoes-de-treinamento/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/gravidez/com-quantas-semanas-comecam-contracoes-de-treinamento/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/contracao-de-treinamento-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/gravidez/como-promover-uma-gravidez-saudavel/</loc>
-    <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/gravidez/como-promover-uma-gravidez-saudavel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/gravidez/como-promover-uma-gravidez-saudavel/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/gravidez-promover-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/gravidez/ferro-na-gravidez/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/gravidez/ferro-na-gravidez/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/gravidez/ferro-na-gravidez/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/ferro-na-gravidez-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/gravidez/gravida-pode-comer-atum/</loc>
-    <lastmod>2026-09-19</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/gravidez/gravida-pode-comer-atum/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/gravidez/gravida-pode-comer-atum/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/atum-na-gravidez-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/gravidez/sinais-de-trabalho-de-parto/</loc>
-    <lastmod>2026-09-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/gravidez/sinais-de-trabalho-de-parto/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/gravidez/sinais-de-trabalho-de-parto/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/sinais-de-parto-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/gravidez/sintomas-de-gravidez/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/gravidez/sintomas-de-gravidez/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/gravidez/sintomas-de-gravidez/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/sintomasdegravidez-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
     <loc>https://observacaoclinica.com/nutricao/</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/"/>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/aleitamento-materno/</loc>
-    <lastmod>2026-09-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/aleitamento-materno/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/aleitamento-materno/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/aleitamento-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/alimentos-para-os-idosos/</loc>
-    <lastmod>2026-09-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/alimentos-para-os-idosos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/alimentos-para-os-idosos/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/idososalimentos-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/as-necessidades-nutricionais-das-criancas/</loc>
-    <lastmod>2026-09-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/as-necessidades-nutricionais-das-criancas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/as-necessidades-nutricionais-das-criancas/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/alimentacao-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/dieta-para-pessoa-hipertensa/</loc>
-    <lastmod>2026-09-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/dieta-para-pessoa-hipertensa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/dieta-para-pessoa-hipertensa/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/dieta-para-hipertensos-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/introducao-de-alimentos/</loc>
-    <lastmod>2026-09-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/introducao-de-alimentos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/introducao-de-alimentos/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/bebe-comendo-introducao-alimentar-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/o-que-comer-antes-e-depois-do-treino/</loc>
-    <lastmod>2026-09-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/o-que-comer-antes-e-depois-do-treino/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/o-que-comer-antes-e-depois-do-treino/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/alimentos-no-treino-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/posso-comer-ovo-todos-os-dias/</loc>
-    <lastmod>2026-09-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/posso-comer-ovo-todos-os-dias/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/posso-comer-ovo-todos-os-dias/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/ovos-cozidos-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/nutricao/vitamina-d-baixa-sintomas-causas/</loc>
-    <lastmod>2026-09-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/vitamina-d-baixa-sintomas-causas/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/vitamina-d-baixa-sintomas-causas/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/vitamina-baixa-d-1200.webp</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://observacaoclinica.com/politica-de-cookies/</loc>
@@ -249,211 +78,64 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/politicas-de-privacidade/"/>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/saude-az/</loc>
+    <loc>https://observacaoclinica.com/saude/</loc>
     <lastmod>2026-08-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/saude-az-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/saude-az/7-sintomas-de-meningite-que-parecem-gripe/</loc>
-    <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/7-sintomas-de-meningite-que-parecem-gripe/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/7-sintomas-de-meningite-que-parecem-gripe/"/>
+    <loc>https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/"/>
     <image:image>
-      <image:loc>https://observacaoclinica.com/img/meningite-1200.webp</image:loc>
+      <image:loc>https://observacaoclinica.com/img/lavar-mao-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/saude-az/colesterol-hdl-bom-ou-ruim/</loc>
-    <lastmod>2026-08-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/colesterol-hdl-bom-ou-ruim/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/colesterol-hdl-bom-ou-ruim/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/colesterol-hdl-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-az/como-tratar-agua-em-casa-prevenir-colera/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/como-tratar-agua-em-casa-prevenir-colera/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/como-tratar-agua-em-casa-prevenir-colera/"/>
+    <loc>https://observacaoclinica.com/saude/como-tratar-agua-em-casa-prevenir-colera/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude/como-tratar-agua-em-casa-prevenir-colera/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude/como-tratar-agua-em-casa-prevenir-colera/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/como-tratar-agua-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/saude-az/convulsao-e-mioclonia-qual-a-diferenca/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/convulsao-e-mioclonia-qual-a-diferenca/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/convulsao-e-mioclonia-qual-a-diferenca/"/>
+    <loc>https://observacaoclinica.com/saude/convulsao-e-mioclonia-qual-a-diferenca/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude/convulsao-e-mioclonia-qual-a-diferenca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude/convulsao-e-mioclonia-qual-a-diferenca/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/convulsoes-e-mioclonia-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/saude-az/glossario-clinico/</loc>
-    <lastmod>2026-08-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/glossario-clinico/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/glossario-clinico/"/>
+    <loc>https://observacaoclinica.com/saude/diagnostico-medico-e-de-enfermagem/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude/diagnostico-medico-e-de-enfermagem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude/diagnostico-medico-e-de-enfermagem/"/>
     <image:image>
-      <image:loc>https://observacaoclinica.com/img/glossario-1200.webp</image:loc>
+      <image:loc>https://observacaoclinica.com/img/medico-e-enfermagem-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/saude-az/hipertensao-arterial-mas-porque/</loc>
-    <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/hipertensao-arterial-mas-porque/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/hipertensao-arterial-mas-porque/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/hipertensao-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-az/insuficiencia-renal/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/insuficiencia-renal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/insuficiencia-renal/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/insuficiencia-renal-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-az/o-que-e-ebola-e-sua-prevencao/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/o-que-e-ebola-e-sua-prevencao/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/o-que-e-ebola-e-sua-prevencao/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/ebola-como-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-az/observacao-clinica-o-que-e/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-az/observacao-clinica-o-que-e/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-az/observacao-clinica-o-que-e/"/>
+    <loc>https://observacaoclinica.com/saude/observacao-clinica-o-que-e/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude/observacao-clinica-o-que-e/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude/observacao-clinica-o-que-e/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/observacao-clinica-o-que-e-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/saude-bucal/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-bucal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-bucal/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/saude-bucal-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-bucal/com-que-frequencia-ir-ao-dentista/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-bucal/com-que-frequencia-ir-ao-dentista/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-bucal/com-que-frequencia-ir-ao-dentista/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/ir-ao-dentista-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-bucal/como-escovar-os-dentes-corretamente/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-bucal/como-escovar-os-dentes-corretamente/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-bucal/como-escovar-os-dentes-corretamente/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/como-escovar-corretamente-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-bucal/o-que-e-carie-dentaria/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-bucal/o-que-e-carie-dentaria/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-bucal/o-que-e-carie-dentaria/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/o-que-e-carie-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/saude-da-mulher-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/atraso-menstrual-12-causas-alem-da-gravidez/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/atraso-menstrual-12-causas-alem-da-gravidez/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/atraso-menstrual-12-causas-alem-da-gravidez/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/atraso-da-menstruacao-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/cheiro-forte-regiao-intima/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/cheiro-forte-regiao-intima/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/cheiro-forte-regiao-intima/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/cheiro-forte-regiao-intima-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/coceira-intima/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/coceira-intima/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/coceira-intima/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/coceira-intima-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/corrimento-marrom-antes-da-menstruacao/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/corrimento-marrom-antes-da-menstruacao/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/corrimento-marrom-antes-da-menstruacao/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/corrimento-marrom-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/corrimento-transparente-sem-cheiro/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/corrimento-transparente-sem-cheiro/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/corrimento-transparente-sem-cheiro/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/corrimento-transparente-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/menstruacao-com-coagulos-e-normal/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/menstruacao-com-coagulos-e-normal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/menstruacao-com-coagulos-e-normal/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/menstruacao-com-coagulos-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/o-que-e-candidiase-vaginal/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/o-que-e-candidiase-vaginal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/o-que-e-candidiase-vaginal/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/candidiasevaginal-1200.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://observacaoclinica.com/saude-da-mulher/o-que-sao-colicas-menstruais/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude-da-mulher/o-que-sao-colicas-menstruais/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude-da-mulher/o-que-sao-colicas-menstruais/"/>
-    <image:image>
-      <image:loc>https://observacaoclinica.com/img/colicas-menstruais-1200.webp</image:loc>
-    </image:image>
+    <loc>https://observacaoclinica.com/saude/postura-ao-usar-o-computador/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/saude/postura-ao-usar-o-computador/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/saude/postura-ao-usar-o-computador/"/>
   </url>
   <url>
     <loc>https://observacaoclinica.com/sobre/</loc>
@@ -462,39 +144,66 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sobre/"/>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/sono/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono/"/>
+    <loc>https://observacaoclinica.com/sono-e-descanso/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/sono-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/sono/como-dormir-rapido/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono/como-dormir-rapido/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono/como-dormir-rapido/"/>
+    <loc>https://observacaoclinica.com/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/mala-arrumada-1200.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/ar-condicionado-1200.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://observacaoclinica.com/sono-e-descanso/como-dormir-rapido/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/como-dormir-rapido/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/como-dormir-rapido/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/como-dormir-rapido-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/sono/habitos-para-dormir-melhor/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono/habitos-para-dormir-melhor/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono/habitos-para-dormir-melhor/"/>
+    <loc>https://observacaoclinica.com/sono-e-descanso/habitos-para-dormir-melhor/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/habitos-para-dormir-melhor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/habitos-para-dormir-melhor/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/habitos-de-dormir-1200.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/"/>
+    <loc>https://observacaoclinica.com/sono-e-descanso/por-que-sonhamos-sono-rem-pesadelos/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/por-que-sonhamos-sono-rem-pesadelos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/por-que-sonhamos-sono-rem-pesadelos/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/por-que-sonhamos-1200.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://observacaoclinica.com/sono-e-descanso/quarto-confortavel-para-dormir/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/quarto-confortavel-para-dormir/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/quarto-confortavel-para-dormir/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/quarto-1200.webp</image:loc>
     </image:image>
   </url>
   <url>

@@ -1,6 +1,6 @@
 import { notifyNewArticles } from "./scripts/push-notify.mjs";
 await notifyNewArticles([{
-    title: "Por que sonhamos? Sono REM, teorias e pesadelos",
-    url: "https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/",
-    image: "https://observacaoclinica.com/img/por-que-sonhamos-1200.webp"
+    title: "Como lavar as mãos antes de cozinhar",
+    url: "https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/",
+    image: "https://observacaoclinica.com/img/lavar-mao-1200.webp"
 }]);

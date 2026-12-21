@@ -5,33 +5,60 @@
     <link>https://observacaoclinica.com/</link>
     <description>Informação médica confiável sobre saúde, doenças, nutrição e bem-estar.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:38:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:56:52 GMT</lastBuildDate>
 
     <item>
-      <title>Por que sonhamos? Sono REM, teorias e pesadelos</title>
-      <link>https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/</link>
-      <description>Por que sonhamos? Entenda o que a ciência sabe sobre os sonhos, o sono REM e os pesadelos noturnos, e quando buscar ajuda profissional de saúde.</description>
-      <category>sono</category>
-      <pubDate>Thu, 03 Dec 2026 12:10:31 GMT</pubDate>
-      <guid>https://observacaoclinica.com/sono/por-que-sonhamos-sono-rem-pesadelos/</guid>
+      <title>Como lavar as mãos antes de cozinhar</title>
+      <link>https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/</link>
+      <description>Saiba como lavar as mãos antes de cozinhar com água e sabonete, passo a passo, e veja erros comuns e dicas para criar o hábito na sua rotina.</description>
+      <category>saude</category>
+      <pubDate>Mon, 21 Dec 2026 19:00:09 GMT</pubDate>
+      <guid>https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/</guid>
     </item>
 
     <item>
-      <title>Como tratar a água em casa para prevenir a cólera</title>
-      <link>https://observacaoclinica.com/saude-az/como-tratar-agua-em-casa-prevenir-colera/</link>
-      <description>Saiba como tratar a água em casa para prevenir a cólera: fervura, cloro, filtro e armazenamento seguro, além de sinais de alerta e quando procurar ajuda.</description>
-      <category>Saúde-AZ</category>
-      <pubDate>Tue, 24 Nov 2026 17:00:09 GMT</pubDate>
-      <guid>https://observacaoclinica.com/saude-az/como-tratar-agua-em-casa-prevenir-colera/</guid>
+      <title>Diagnóstico médico e de enfermagem: qual a diferença?</title>
+      <link>https://observacaoclinica.com/saude/diagnostico-medico-e-de-enfermagem/</link>
+      <description>Entenda a diferença entre diagnóstico médico e diagnóstico de enfermagem, o que cada um avalia e como isso aparece em um atendimento de saúde.</description>
+      <category>saude</category>
+      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
+      <guid>https://observacaoclinica.com/saude/diagnostico-medico-e-de-enfermagem/</guid>
     </item>
 
     <item>
-      <title>Termos de uso</title>
-      <link>https://observacaoclinica.com/termos-de-uso/</link>
-      <description>Leia os Termos de Uso da Observação Clínica e saiba como utilizamos o nosso site, protegemos as suas informações e garantimos a sua segurança online.</description>
-      <category>termos-de-uso</category>
-      <pubDate>Sat, 21 Nov 2026 10:35:00 GMT</pubDate>
-      <guid>https://observacaoclinica.com/termos-de-uso/</guid>
+      <title>Postura ao usar o computador: como ajustar cadeira e tela</title>
+      <link>https://observacaoclinica.com/saude/postura-ao-usar-o-computador/</link>
+      <description>Aprenda a manter a postura correta no computador: veja como ajustar cadeira, tela, teclado e mouse e criar uma rotina de pausas no dia a dia.</description>
+      <category>saude</category>
+      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
+      <guid>https://observacaoclinica.com/saude/postura-ao-usar-o-computador/</guid>
+    </item>
+
+    <item>
+      <title>Como arrumar a mala para dormir bem em viagem</title>
+      <link>https://observacaoclinica.com/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/</link>
+      <description>Veja como arrumar a mala para dormir bem em viagem: itens simples, organização por etapas e exemplo prático para descansar melhor fora de casa.</description>
+      <category>sono-e-descanso</category>
+      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
+      <guid>https://observacaoclinica.com/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/</guid>
+    </item>
+
+    <item>
+      <title>Como dormir bem sem ar-condicionado nem ventilador</title>
+      <link>https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/</link>
+      <description>Veja como dormir bem sem ar-condicionado com ajustes simples no quarto, na roupa de cama e na rotina da noite, para enfrentar o calor.</description>
+      <category>sono-e-descanso</category>
+      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
+      <guid>https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/</guid>
+    </item>
+
+    <item>
+      <title>Como criar um quarto confortável para dormir</title>
+      <link>https://observacaoclinica.com/sono-e-descanso/quarto-confortavel-para-dormir/</link>
+      <description>Quarto confortável para dormir: veja como ajustar luz, ruído, temperatura, cama e rotina com passos simples e um exemplo prático do dia a dia.</description>
+      <category>sono-e-descanso</category>
+      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
+      <guid>https://observacaoclinica.com/sono-e-descanso/quarto-confortavel-para-dormir/</guid>
     </item>
 
     <item>
@@ -39,35 +66,17 @@
       <link>https://observacaoclinica.com/politicas-de-privacidade/</link>
       <description>Temos nossas politicas e privacidades, saiba mais.</description>
       <category>politicas-de-privacidade</category>
-      <pubDate>Sat, 21 Nov 2026 10:32:26 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 09:46:14 GMT</pubDate>
       <guid>https://observacaoclinica.com/politicas-de-privacidade/</guid>
     </item>
 
     <item>
-      <title>Descubra como usar correctamente os alimentos</title>
-      <link>https://observacaoclinica.com/nutricao/</link>
-      <description>Descubra como usar corretamente os alimentos: dicas de nutrição, alimentação saudável e cuidados essenciais para toda a família. Confira agora!</description>
-      <category>Nutrição</category>
-      <pubDate>Tue, 17 Nov 2026 15:26:44 GMT</pubDate>
-      <guid>https://observacaoclinica.com/nutricao/</guid>
-    </item>
-
-    <item>
-      <title>Sobre Nós</title>
-      <link>https://observacaoclinica.com/sobre/</link>
-      <description>A Observação Clínica é uma equipe dedicada à excelência em cuidados de saúde. Conheça nossa missão, visão, valores e equipe.</description>
-      <category>sobre</category>
-      <pubDate>Tue, 17 Nov 2026 14:34:37 GMT</pubDate>
-      <guid>https://observacaoclinica.com/sobre/</guid>
-    </item>
-
-    <item>
-      <title>Políticas de cookies</title>
-      <link>https://observacaoclinica.com/politica-de-cookies/</link>
-      <description>Temos nossas politicas e privacidades, saiba mais.</description>
-      <category>politica-de-cookies</category>
-      <pubDate>Tue, 17 Nov 2026 14:34:37 GMT</pubDate>
-      <guid>https://observacaoclinica.com/politica-de-cookies/</guid>
+      <title>Termos de uso</title>
+      <link>https://observacaoclinica.com/termos-de-uso/</link>
+      <description>Leia os Termos de Uso da Observação Clínica e saiba como utilizamos o nosso site, protegemos as suas informações e garantimos a sua segurança online.</description>
+      <category>termos-de-uso</category>
+      <pubDate>Mon, 21 Dec 2026 09:43:03 GMT</pubDate>
+      <guid>https://observacaoclinica.com/termos-de-uso/</guid>
     </item>
 
     <item>
@@ -75,26 +84,17 @@
       <link>https://observacaoclinica.com/equipe/</link>
       <description>Equipe técnica e nosso editorial</description>
       <category>equipe</category>
-      <pubDate>Tue, 17 Nov 2026 14:34:37 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 09:38:07 GMT</pubDate>
       <guid>https://observacaoclinica.com/equipe/</guid>
     </item>
 
     <item>
-      <title>Como escovar os dentes corretamente: passo a passo completo</title>
-      <link>https://observacaoclinica.com/saude-bucal/como-escovar-os-dentes-corretamente/</link>
-      <description>Veja como escovar os dentes corretamente: passo a passo da técnica, tempo, frequência, creme dental com flúor, escova e quando procurar o dentista.</description>
-      <category>saude-bucal</category>
-      <pubDate>Sat, 14 Nov 2026 09:29:19 GMT</pubDate>
-      <guid>https://observacaoclinica.com/saude-bucal/como-escovar-os-dentes-corretamente/</guid>
-    </item>
-
-    <item>
-      <title>Como dormir rápido: hábitos que ajudam a pegar no sono</title>
-      <link>https://observacaoclinica.com/sono/como-dormir-rapido/</link>
-      <description>Como dormir rápido? Veja rotina, quarto ideal, cuidados com telas e cafeína, relaxamento e o que fazer quando o sono não vem, com sinais de alerta.</description>
-      <category>sono</category>
-      <pubDate>Mon, 09 Nov 2026 04:22:10 GMT</pubDate>
-      <guid>https://observacaoclinica.com/sono/como-dormir-rapido/</guid>
+      <title>Sobre Nós</title>
+      <link>https://observacaoclinica.com/sobre/</link>
+      <description>A Observação Clínica é uma equipe dedicada à excelência em cuidados de saúde. Conheça nossa missão, visão, valores e equipe.</description>
+      <category>sobre</category>
+      <pubDate>Mon, 21 Dec 2026 09:35:38 GMT</pubDate>
+      <guid>https://observacaoclinica.com/sobre/</guid>
     </item>
   </channel>
 </rss>

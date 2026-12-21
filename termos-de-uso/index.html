@@ -84,56 +84,10 @@
             </button>
             <!-- MENU DESKTOP -->
             <nav aria-label="Menu principal" class="hidden md:flex items-center space-x-6 relative">
-                <a href="/nutricao/" class="hover:text-blue-500 transition-colors">
-                    NUTRIÇÃO
-                </a>
-                <a href="/gravidez/" class="hover:text-blue-400 transition-colors">
-                    GRAVIDEZ
-                </a>
-                <!-- SAUDE-AZ -->
-                <div class="group relative">
-                    <button id="saude-az-toggle" aria-label="Abrir submenu Saúde AZ" aria-haspopup="true"
-                        aria-expanded="false" aria-controls="submenu-saude"
-                        class="hover:text-blue-400 flex items-center gap-1 transition-colors">
-                        SAÚDE-AZ
-                        <img src="/favicon/chevron-down.svg"
-                            class="w-3 h-3 chevron-icon transition-transform duration-300" alt="saudeaz"
-                            aria-hidden="true">
-                    </button>
-                    <div id="submenu-saude" role="menu" aria-label="Submenu Saúde" class="absolute left-0 mt-2 w-48 rounded-lg shadow-lg opacity-0 invisible
-                          group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 bg-white">
-                        <a href="/saude-da-mulher/" role="menuitem"
-                            class="block px-4 py-2 rounded-lg hover:text-blue-400">SAÚDE
-                            DA MULHER</a>
-                        <a href="/saude-az/" role="menuitem"
-                            class="block px-4 py-2 rounded-lg hover:text-blue-400">DOENÇAS E
-                            CONDIÇÕES
-                        </a>
-                    </div>
-                </div>
-                <!-- BEM-ESTAR -->
-                <div class="group relative">
-                    <button aria-label="Abrir submenu Bem-estar" aria-haspopup="true" aria-expanded="false"
-                        aria-controls="submenu-bemestar"
-                        class="hover:text-blue-500 flex items-center gap-1 transition-colors">
-                        BEM-ESTAR
-                        <img src="/favicon/chevron-down.svg"
-                            class="w-3 h-3 chevron-icon transition-transform duration-300" alt="bem-estar"
-                            aria-hidden="true">
-                    </button>
-                    <div id="submenu-bemestar" role="menu" aria-label="Submenu Bem-estar" class="absolute left-0 mt-2 w-48 rounded-lg shadow-lg opacity-0 invisible
-                       group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 bg-white">
-                        <a href="/sono/" role="menuitem" class="block px-4 py-2 rounded-lg hover:text-blue-400">
-                            SONO
-                        </a>
-                        <a href="/saude-bucal/" role="menuitem" class="block px-4 py-2 rounded-lg hover:text-blue-400">
-                            SAÚDE BUCAL
-                        </a>
-                    </div>
-                </div>
-                <a href="/calculadoras/" class="hover:text-blue-400 transition-colors">
-                    CALCULADORAS
-                </a>
+                <a href="/nutricao/" class="hover:text-blue-500 transition-colors">NUTRIÇÃO</a>
+                <a href="/saude/" class="hover:text-blue-500 transition-colors">SAÚDE</a>
+                <a href="/sono-e-descanso/" class="hover:text-blue-500 transition-colors">SONO E DESCANSO</a>
+                <a href="/dicionario/" class="hover:text-blue-500 transition-colors">DICIONÁRIO</a>
                 <!-- PESQUISA NO PC -->
                 <div class="relative">
                     <button id="search-btn" aria-label="Abrir pesquisa">
@@ -181,58 +135,21 @@
                         alt="Observação clínica" fetchpriority="high">
                 </a>
                 <button id="close-menu" class="text-2xl focus:outline-none" aria-label="Fechar menu">
-                    <img src="/favicon/x.svg" width="12" height="12" class="w-3 h-3" alt="" aria-hidden="true">
+                    <img src="/favicon/x.svg" width="18" height="18" alt="" aria-hidden="true">
                 </button>
             </div>
         </div>
-
         <!-- CATEGORIAS -->
         <div class="flex-1 overflow-y-auto overscroll-contain">
             <nav class="flex flex-col">
                 <a href="/nutricao/" class="border-b border-solid border-gray-200 hover:text-blue-400 py-3">NUTRIÇÃO</a>
-                <a href="/gravidez/" class="border-b border-solid border-gray-200 hover:text-blue-400 py-3">GRAVIDEZ</a>
-
-                <!-- SAÚDE-AZ -->
-                <div>
-                    <button id="saude-az-toggle-mobile" aria-expanded="false" aria-controls="saude-az-submenu-mobile"
-                        class="flex justify-between items-center w-full hover:text-blue-400 transition-colors">
-                        <span>SAÚDE-AZ</span>
-                        <img src="/favicon/chevron-down.svg"
-                            class="w-3 h-3 chevron-icon transition-transform duration-300" id="saude-az-icon-mobile"
-                            alt="saude-az" aria-hidden="true">
-                    </button>
-                    <div id="saude-az-submenu-mobile" role="menu" aria-label="Submenu Saúde mobile" class="spana ml-4 mt-2 flex flex-col space-y-3 hidden
-                          opacity-0 transform -translate-y-1 transition-all duration-300">
-                        <a href="/saude-da-mulher/" role="menuitem" class="hover:text-blue-400">
-                            SAÚDE DA MULHER
-                        </a>
-                        <a href="/saude-az/" role="menuitem" class="hover:text-blue-400">
-                            DOENÇAS E CONDIÇÕES
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Submenu BEM-ESTAR -->
-                <div>
-                    <button id="bemestar-toggle-mobile" aria-expanded="false" aria-controls="bemestar-submenu-mobile"
-                        class="flex justify-between items-center w-full hover:text-blue-400 transition-colors">
-                        <span>BEM-ESTAR</span>
-                        <img src="/favicon/chevron-down.svg"
-                            class="w-3 h-3 chevron-icon transition-transform duration-300" id="bemestar-icon-mobile"
-                            alt="bem-estar" aria-hidden="true">
-                    </button>
-                    <div id="bemestar-submenu-mobile" role="menu" aria-label="Submenu Bem-estar mobile" class="spana ml-4 mt-2 flex flex-col space-y-3 hidden
-                         opacity-0 transform -translate-y-1 transition-all duration-300">
-                        <a href="/sono/" role="menuitem" class="hover:text-blue-400">
-                            SONO</a>
-                        <a href="/saude-bucal/" role="menuitem" class="hover:text-blue-400">
-                            SAÚDE BUCAL</a>
-                    </div>
-                </div>
-                <!-- CALCULADORAS -->
-                <a href="/calculadoras/" class="border-b border-solid border-gray-200 hover:text-blue-400 py-3">
-                    CALCULADORAS
+                <a href="/saude/" class="border-b border-solid border-gray-200 hover:text-blue-400 py-3">SAÚDE</a>
+                <a href="/sono-e-descanso/" class="border-b border-solid border-gray-200 hover:text-blue-400 py-3">SONO
+                    E
+                    DESCANSO
                 </a>
+                <a href="/dicionario/"
+                    class="border-b border-solid border-gray-200 hover:text-blue-400 py-3">DICIONÁRIO</a>
             </nav>
         </div>
         <!-- REDES SOCIAIS -->
@@ -288,34 +205,16 @@
             aconselhamento ou o tratamento prestado por médicos ou outros profissionais de saúde qualificados.</p>
 
         <h2>3. Uso do conteúdo</h2>
-        <p>Todo o conteúdo disponibilizado no site — incluindo textos, imagens, vídeos, tabelas, calculadoras e
-            ferramentas
-            destina-se exclusivamente a fins <b>informativos e educativos</b>. O conteúdo não deve ser utilizado como
-            única
-            base para autodiagnóstico, automedicação ou decisões relacionadas com tratamentos de saúde.</p>
+        <p>Todo o conteúdo disponibilizado no site: incluindo textos, imagens, tabelas, calculadoras destina-se
+            exclusivamente a fins <b>informativos e educativos</b>. O conteúdo não deve ser utilizado como
+            única base para autodiagnóstico, automedicação ou decisões relacionadas com tratamentos de saúde.</p>
 
         <p>O usuário compromete-se a utilizar o conteúdo de forma ética, responsável e de acordo com as normas vigentes,
             abstendo-se de modificar, reproduzir, copiar ou distribuir o material sem autorização prévia e expressa dos
-            administradores do site.</p>
+            administradores do site.
+        </p>
 
-        <h2>4. Ferramentas disponíveis</h2>
-        <p>O site disponibiliza ferramentas de apoio educacional e clínico, tais como:</p>
-        <ul class="list-disc list-inside">
-            <li><b>Calculadora de IMC:</b> fornece estimativas de índice de massa corporal com base em peso e
-                altura, servindo apenas como orientação.</li>
-            <li><b>Diluição de medicamentos:</b> ajuda a calcular proporções e concentrações para fins de estudo e
-                referência profissional.</li>
-            <li><b>Prescrição médica simulada:</b> apresenta valores de referência baseados em constantes vitais,
-                para uso educacional.</li>
-            <li><b>Constantes vitais:</b> oferece informações sobre parâmetros clínicos e seus valores normais. E
-                outras ferramentas.</li>
-        </ul>
-        <p>Todas as ferramentas têm carácter <b>informativo</b> e devem ser utilizadas com discernimento. Os resultados
-            fornecidos pelas ferramentas têm carácter informativo e devem ser interpretados em conjunto com a avaliação
-            de um
-            profissional de saúde, quando aplicável.</p>
-
-        <h2>5. Limitação de responsabilidade</h2>
+        <h2>4. Limitação de responsabilidade</h2>
         <p>A <b>Observação Clínica</b> não presta serviços médicos, de enfermagem ou farmacêuticos. Nenhum
             conteúdo do site substitui a avaliação individualizada realizada por profissionais habilitados.
             Embora a <a href="/"> Observação Clínica</a> procure manter as informações atualizadas e baseadas em
@@ -329,20 +228,20 @@
             total
             responsabilidade por decisões tomadas com base nelas.</p>
 
-        <h2>6. Propriedade intelectual</h2>
+        <h2>5. Propriedade intelectual</h2>
         <p>Todos os direitos autorais e de propriedade intelectual sobre os conteúdos disponibilizados no site incluindo
             textos, imagens, logotipos, ferramentas e código-fonte pertencem à <b>Observação Clínica</b> ou a seus
             licenciadores. É permitida a citação de pequenos trechos, desde que seja indicada claramente a fonte e
             incluído um
             link para o artigo original.</p>
 
-        <h2>7. Links externos</h2>
+        <h2>6. Links externos</h2>
         <p>O site pode conter links para plataformas, sites e serviços de terceiros. Esses links são fornecidos apenas
             para
             conveniência do usuário. A <b>Observação Clínica</b> não controla e não é responsável pelo conteúdo,
             políticas de privacidade ou práticas de qualquer site externo.</p>
 
-        <h2>8. Privacidade e proteção de dados</h2>
+        <h2>7. Privacidade e proteção de dados</h2>
         <p>Respeitamos a sua privacidade. Informações eventualmente coletadas (como e-mails para contato) são tratadas
             com
             confidencialidade e utilizadas exclusivamente para fins de comunicação com o usuário. Os dados poderão ser
@@ -350,30 +249,29 @@
             legislação aplicável e com a nossa <a href="/politicas-de-privacidade/">Política de privacidade</a>.
         </p>
 
-        <h2>9. Alterações dos termos</h2>
+        <h2>8. Alterações dos termos</h2>
         <p>A <b>Observação Clínica</b> reserva-se o direito de modificar, atualizar ou remover quaisquer
             disposições destes Termos de Uso a qualquer momento, as alterações entram em vigor após a publicação da nova
             versão nesta página. Recomendamos que os usuários revisitem periodicamente esta página para manter-se
             informados
             sobre possíveis alterações.</p>
 
-        <h2>10. Suspensão ou encerramento de acesso</h2>
+        <h2>9. Suspensão ou encerramento de acesso</h2>
         <p>O uso indevido da plataforma, o descumprimento destes Termos ou a tentativa de comprometer a segurança do
             site
             podem resultar na suspensão temporária ou definitiva do acesso do usuário.</p>
 
-        <h2>11. Jurisdição aplicável</h2>
+        <h2>10. Jurisdição aplicável</h2>
         <p>Estes Termos de Uso são regidos pelas leis da República de Moçambique, sem prejuízo dos direitos que possam
             ser
             assegurados aos utilizadores pela legislação aplicável no seu país de residência, quando exigido por lei.
         </p>
 
-        <h2>12. Contato</h2>
+        <h2>11. Contato</h2>
         <p>Para dúvidas, sugestões, solicitações de autorização ou informações adicionais sobre estes Termos de Uso,
             entre
             em contato com nossa equipe por e-mail: <b>observacaoclinic@gmail.com</b>.</p>
-
-        <p class="text-center"><em>Última atualização: Maio de 2026.</em></p>
+        <p class="text-center"><em>Última atualização: Dezembro de 2026.</em></p>
     </main>
     <footer class="footer">
         <div class="footer-container">
@@ -381,16 +279,16 @@
                 <!-- LOGO -->
                 <div class="logo">
                     <a href="/">
-                        <img src="/img/observacao.svg" alt="Observação clinica" width="153" height="40"> </a>
+                        <img src="/img/observacao.svg" alt="Observação clinica" width="153" height="40">
                     </a>
                 </div>
             </div>
             <div class="footer-topa">
                 <p class="aviso">
-                    É um espaço informativo, de divulgação e educação sobre temas relacionados com saúde, nutrição e
-                    bem-estar. As
-                    informações publicadas não devem ser utilizadas como substituto ao diagnóstico ou tratamento
-                    especializado, e consulte sempre um profissional de saúde.
+                    É um espaço informativo, de divulgação e educação sobre temas relacionados com saúde, nutrição,
+                    sono, descanso e hábitos. As informações publicadas não devem ser utilizadas como substituto ao
+                    diagnóstico ou
+                    tratamento especializado e consulte sempre um profissional de saúde.
                 </p>
                 <!-- REDES -->
                 <div class="rede">
@@ -430,14 +328,10 @@
                     <a href="/politicas-de-privacidade/">Políticas de privacidade</a>
                 </div>
                 <div class="column">
-                    <b>SAÚDE-AZ</b>
-                    <a href="/saude-da-mulher/">Saúde da mulher</a>
-                    <a href="/saude-az/">Doenças e condições</a>
-                </div>
-                <div class="column">
-                    <b>BEM-ESTAR</b>
-                    <a href="/sono/">Sono</a>
-                    <a href="/saude-bucal/">Saúde bucal</a>
+                    <b>CONTEÚDOS</b>
+                    <a href="/saude/">Saúde</a>
+                    <a href="/nutricao/">Nutrição</a>
+                    <a href="/sono-e-descanso/">Sono e descanso</a>
                 </div>
             </div>
         </div>
