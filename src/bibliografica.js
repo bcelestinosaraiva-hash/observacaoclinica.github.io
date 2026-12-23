@@ -30,8 +30,6 @@ Promise.all([
   carregarPostsRecentes('/br/recente/index.html', 'posts-recente')
 ]);
 
-
-
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll("table").forEach(function (table) {
     // evita envolver de novo se já estiver dentro de um wrapper
@@ -43,3 +41,75 @@ document.addEventListener("DOMContentLoaded", function () {
     wrapper.appendChild(table);
   });
 });
+
+/* Barra de progresso de leitura, por baixo do header */
+(function () {
+  'use strict';
+
+  var CONFIG = {
+    cor: '#67aaf7',
+    altura: 1,          // espessura em píxeis
+    header: 'header'    // seletor CSS do seu header
+  };
+
+  function iniciar() {
+    // Evita criar duas barras se o script for incluído duas vezes
+    if (document.getElementById('barra-leitura')) return;
+    var header = document.querySelector(CONFIG.header);
+    var barra = document.createElement('div');
+    barra.id = 'barra-leitura';
+    barra.setAttribute('aria-hidden', 'true');
+
+    var s = barra.style;
+    s.position = 'fixed';
+    s.left = '0';
+    s.top = '0';
+    s.width = '100%';
+    s.height = CONFIG.altura + 'px';
+    s.background = CONFIG.cor;
+    s.transformOrigin = 'left center';
+    s.transform = 'scaleX(0)';
+    s.zIndex = '100';
+    s.pointerEvents = 'none'; // nunca bloqueia cliques
+
+    document.body.appendChild(barra);
+    var agendado = false;
+    function atualizar() {
+      agendado = false;
+      var raiz = document.documentElement;
+      var posicao = window.pageYOffset || raiz.scrollTop;
+      var maximo = raiz.scrollHeight - raiz.clientHeight;
+      var progresso = maximo > 0 ? Math.min(Math.max(posicao / maximo, 0), 1) : 0;
+
+      // Fica colada ao fundo do header; se o header sair do ecrã, vai para o topo
+      var topo = header ? Math.max(header.getBoundingClientRect().bottom, 0) : 0;
+
+      barra.style.top = topo + 'px';
+      barra.style.transform = 'scaleX(' + progresso + ')';
+    }
+
+    function pedirAtualizacao() {
+      if (!agendado) {
+        agendado = true;
+        window.requestAnimationFrame(atualizar);
+      }
+    }
+
+    window.addEventListener('scroll', pedirAtualizacao, { passive: true });
+    window.addEventListener('resize', pedirAtualizacao, { passive: true });
+    window.addEventListener('load', pedirAtualizacao);
+
+    // Recalcula quando a altura da página muda (imagens, anúncios)
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(pedirAtualizacao).observe(document.body);
+    }
+
+    atualizar();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', iniciar);
+  } else {
+    iniciar();
+  }
+})();
