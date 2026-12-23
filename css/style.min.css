@@ -1125,16 +1125,24 @@ textarea {
 }
 
 .cookie-content p {
-    color: #242323;
-    font-size: 16px;
-    line-height: 26px
+    color: #000000;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 25px
+}
+
+.cookie-content b {
+    color: #000000;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 25px
 }
 
 .cookie-content a {
     color: #041f35;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 26px
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 25px
 }
 
 @media (width>=769px) {
@@ -1153,13 +1161,13 @@ textarea {
 
 .btn-primary {
     color: #fff;
-    background: #003060;
+    background: #1565c0;
     border: none;
     border-radius: 10px
 }
 
 .btn-primary:hover {
-    background: #1565c0
+    background: #5381e4
 }
 
 .btn-secondary {
@@ -1231,6 +1239,7 @@ textarea {
     gap: 10px;
     width: 600px;
     max-width: 90%;
+    margin-top: -2px;
     padding: 14px;
     font-size: 16px;
     display: flex;
@@ -1291,7 +1300,7 @@ textarea {
 
 #push-accept {
     color: #fff;
-    background: #5381e4;
+    background: #1565c0;
     border-radius: 6px;
     font-weight: 400
 }
@@ -1691,38 +1700,6 @@ blockquote cite::before {
         line-height: 26px;
     }
 }
-
-
-.aviso-calculadora {
-    background: #eef2f2;
-    border: 1px solid #eef2f2;
-    border-radius: 12px;
-    padding: 14px 18px;
-    margin: 10px auto;
-    max-width: 700px;
-    border-left: 3px solid #4bbfe6;
-    text-align: left;
-    font-size: 16px;
-    line-height: 26px;
-    color: #033036;
-}
-
-.aviso-calculadora b {
-    color: #131414;
-}
-
-@media (prefers-color-scheme: dark) {
-    .aviso-calculadora {
-        background: #0f2a2e;
-        border-color: #1d5760;
-        color: #cdeff3;
-    }
-
-    .aviso-calculadora b {
-        color: #6fd8e4;
-    }
-}
-
 
 .autora-linha {
     display: flex;
