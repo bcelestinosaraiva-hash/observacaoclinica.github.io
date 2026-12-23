@@ -291,17 +291,23 @@ ol {
 
 ol li {
     counter-increment: item;
+    position: relative;
+    display: block;
     font-size: inherit;
-    align-items: flex-start;
     margin: 0;
-    padding: 5px;
-    display: flex
+    padding: 5px 5px 5px 32px
+}
+
+ol li a {
+    text-decoration: underline;
+    color: #005670
 }
 
 ol li:before {
     content: counter(item) ".";
-    color: #1e90ff;
-    margin-right: 5px
+    position: absolute;
+    left: 5px;
+    color: #1e90ff
 }
 
 main {

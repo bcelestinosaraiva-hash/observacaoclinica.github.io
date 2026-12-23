@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://observacaoclinica.com/equipe/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/equipe/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/equipe/"/>
   </url>
@@ -61,19 +61,46 @@
   </url>
   <url>
     <loc>https://observacaoclinica.com/nutricao/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/"/>
   </url>
   <url>
+    <loc>https://observacaoclinica.com/nutricao/como-congelar-mandioca-descascada/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/como-congelar-mandioca-descascada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/como-congelar-mandioca-descascada/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/mandioca-descascada-1200.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://observacaoclinica.com/nutricao/como-guardar-lanche-trabalho-sem-geladeira/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/como-guardar-lanche-trabalho-sem-geladeira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/como-guardar-lanche-trabalho-sem-geladeira/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/lanche-no-trabalho-1200.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://observacaoclinica.com/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/organizar-a-geladeira-1200.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://observacaoclinica.com/politica-de-cookies/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/politica-de-cookies/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/politica-de-cookies/"/>
   </url>
   <url>
     <loc>https://observacaoclinica.com/politicas-de-privacidade/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/politicas-de-privacidade/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/politicas-de-privacidade/"/>
   </url>
@@ -139,13 +166,13 @@
   </url>
   <url>
     <loc>https://observacaoclinica.com/sobre/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sobre/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sobre/"/>
   </url>
   <url>
     <loc>https://observacaoclinica.com/sono-e-descanso/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/sono-e-descanso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/sono-e-descanso/"/>
     <image:image>
@@ -208,7 +235,7 @@
   </url>
   <url>
     <loc>https://observacaoclinica.com/termos-de-uso/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/termos-de-uso/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/termos-de-uso/"/>
     <image:image>

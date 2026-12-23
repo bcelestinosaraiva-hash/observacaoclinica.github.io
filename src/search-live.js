@@ -1,4 +1,5 @@
 const pages = [
+  { title: "Como organizar a geladeira para evitar contaminação", url: '/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/' },
   { title: "Diagnóstico médico e de enfermagem: qual a diferença?", url: "/saude/diagnostico-medico-e-de-enfermagem/" },
   { title: "Como arrumar a mala para dormir bem em viagem", url: "/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/" },
   { title: "Como lavar as mãos antes de cozinhar", url: "/saude/como-lavar-as-maos-antes-de-cozinhar/" },
@@ -11,7 +12,9 @@ const pages = [
   { title: "Como tratar a água em casa para prevenir a cólera", url: "/saude/como-tratar-agua-em-casa-prevenir-colera/" },
   { title: "Como dormir rápido: hábitos que ajudam a pegar no sono", url: "/sono-e-descanso/como-dormir-rapido/" },
   { title: "Como dormir bem sem ar-condicionado nem ventilador", url: "/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/" },
-  { title: "Como criar um quarto confortável para dormir", url: '/sono-e-descanso/quarto-confortavel-para-dormir/' }
+  { title: "Como criar um quarto confortável para dormir", url: '/sono-e-descanso/quarto-confortavel-para-dormir/' },
+  { title: "Como congelar mandioca descascada corretamente", url: "/nutricao/como-congelar-mandioca-descascada/" },
+  { title: "Como guardar lanche no trabalho sem geladeira", url: "/nutricao/como-guardar-lanche-trabalho-sem-geladeira/" }
 ];
 
 // =====================================================
