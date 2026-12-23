@@ -81,7 +81,6 @@ a img {
     object-fit: cover
 }
 
-.calculadora,
 .footer,
 .footer-container,
 .meta i,
@@ -186,14 +185,6 @@ nav {
         font-weight: 400
     }
 
-    /* tira a linha e as margens do botão */
-    #mobile-menu nav button#saude-az-toggle-mobile,
-    #mobile-menu nav button#bemestar-toggle-mobile {
-        border: 0 !important;
-        margin: 0 !important;
-        padding: 12px 0 !important;
-    }
-
     /* a linha passa para o bloco (botão + submenu) */
     #mobile-menu nav>div {
         border-bottom: 1px solid #e5e7eb;
@@ -295,7 +286,7 @@ ol li {
     display: block;
     font-size: inherit;
     margin: 0;
-    padding: 5px 5px 5px 32px
+    padding: 5px 5px 5px 25px
 }
 
 ol li a {
@@ -306,7 +297,7 @@ ol li a {
 ol li:before {
     content: counter(item) ".";
     position: absolute;
-    left: 5px;
+    left: 0px;
     color: #1e90ff
 }
 
@@ -701,7 +692,6 @@ header img {
 }
 
 .botao,
-.calculadora,
 .perfil,
 .taga a {
     transition: .3s
@@ -783,7 +773,6 @@ header img {
     margin-top: 0
 }
 
-.calculadora,
 .linkar,
 .taga a {
     text-decoration: none
@@ -886,50 +875,15 @@ header img {
     font-size: 14px
 }
 
-
-
-.calculadora {
-    z-index: 2px;
-    background-position: 50%;
-    background-size: cover;
-    border-radius: 10px;
-    align-items: flex-end;
-    min-height: 260px;
-    padding: 30px;
-    display: flex;
-    overflow: hidden
-}
-
 .iconsa,
 .linkar {
     justify-content: center
-}
-
-.calculadora:before {
-    content: "";
-    z-index: 0;
-    background: linear-gradient(#00000073, #000000f2);
-    position: absolute;
-    inset: 0
-}
-
-.calculadora-content {
-    z-index: 1;
-    width: 100%;
-    position: relative
 }
 
 #push-prompt,
 .cookie-banner {
     position: fixed;
     background: #ffffff
-}
-
-.calculadora h2 {
-    margin-bottom: 15px;
-    font-size: 22px;
-    font-weight: 500;
-    line-height: 36px
 }
 
 .botao {
@@ -1589,11 +1543,6 @@ svg.icon {
     .breadcrumbs {
         margin-top: -15px
     }
-}
-
-#saude-az-toggle.open .chevron-icon,
-.group:hover .chevron-icon {
-    transform: rotate(180deg)
 }
 
 .chevron-icon {
