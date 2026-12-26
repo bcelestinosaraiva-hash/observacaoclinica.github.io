@@ -1,4 +1,5 @@
 const pages = [
+  { title: "Pode congelar ovo cozido? Veja o que muda", url: "/nutricao/pode-congelar-ovo-cozido/", },
   { title: "Como organizar a geladeira para evitar contaminação", url: '/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/' },
   { title: "Diagnóstico médico e de enfermagem: qual a diferença?", url: "/saude/diagnostico-medico-e-de-enfermagem/" },
   { title: "Como arrumar a mala para dormir bem em viagem", url: "/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/" },

@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://observacaoclinica.com/nutricao/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/"/>
   </url>
@@ -90,6 +90,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/"/>
     <image:image>
       <image:loc>https://observacaoclinica.com/img/organizar-a-geladeira-1200.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://observacaoclinica.com/nutricao/pode-congelar-ovo-cozido/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://observacaoclinica.com/nutricao/pode-congelar-ovo-cozido/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://observacaoclinica.com/nutricao/pode-congelar-ovo-cozido/"/>
+    <image:image>
+      <image:loc>https://observacaoclinica.com/img/ovo-congelado-1200.webp</image:loc>
     </image:image>
   </url>
   <url>

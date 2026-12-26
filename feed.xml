@@ -5,7 +5,25 @@
     <link>https://observacaoclinica.com/</link>
     <description>Informação médica confiável sobre saúde, doenças, nutrição e bem-estar.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:15:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:47:37 GMT</lastBuildDate>
+
+    <item>
+      <title>Pode congelar ovo cozido? Veja o que muda</title>
+      <link>https://observacaoclinica.com/nutricao/pode-congelar-ovo-cozido/</link>
+      <description>Pode congelar ovo cozido? Entenda o que muda na textura, o que dizem as fontes oficiais e como guardar e aproveitar suas sobras na geladeira.</description>
+      <category>Nutrição</category>
+      <pubDate>Sat, 26 Dec 2026 16:50:10 GMT</pubDate>
+      <guid>https://observacaoclinica.com/nutricao/pode-congelar-ovo-cozido/</guid>
+    </item>
+
+    <item>
+      <title>Descubra como usar correctamente os alimentos</title>
+      <link>https://observacaoclinica.com/nutricao/</link>
+      <description>Descubra como usar corretamente os alimentos: dicas de nutrição, alimentação saudável e cuidados essenciais para toda a família. Confira agora!</description>
+      <category>Nutrição</category>
+      <pubDate>Sat, 26 Dec 2026 11:51:46 GMT</pubDate>
+      <guid>https://observacaoclinica.com/nutricao/</guid>
+    </item>
 
     <item>
       <title>Como congelar mandioca descascada corretamente</title>
@@ -32,15 +50,6 @@
       <category>Nutrição</category>
       <pubDate>Wed, 23 Dec 2026 10:22:10 GMT</pubDate>
       <guid>https://observacaoclinica.com/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/</guid>
-    </item>
-
-    <item>
-      <title>Descubra como usar correctamente os alimentos</title>
-      <link>https://observacaoclinica.com/nutricao/</link>
-      <description>Descubra como usar corretamente os alimentos: dicas de nutrição, alimentação saudável e cuidados essenciais para toda a família. Confira agora!</description>
-      <category>Nutrição</category>
-      <pubDate>Wed, 23 Dec 2026 07:28:47 GMT</pubDate>
-      <guid>https://observacaoclinica.com/nutricao/</guid>
     </item>
 
     <item>
@@ -86,15 +95,6 @@
       <category>sono-e-descanso</category>
       <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
       <guid>https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/</guid>
-    </item>
-
-    <item>
-      <title>Como criar um quarto confortável para dormir</title>
-      <link>https://observacaoclinica.com/sono-e-descanso/quarto-confortavel-para-dormir/</link>
-      <description>Quarto confortável para dormir: veja como ajustar luz, ruído, temperatura, cama e rotina com passos simples e um exemplo prático do dia a dia.</description>
-      <category>sono-e-descanso</category>
-      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
-      <guid>https://observacaoclinica.com/sono-e-descanso/quarto-confortavel-para-dormir/</guid>
     </item>
   </channel>
 </rss>
