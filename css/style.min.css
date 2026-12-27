@@ -1076,28 +1076,29 @@ textarea {
 
 .cookie-content h3 {
     margin: 0 0 12px;
-    font-size: 20px
+    font-size: 20px;
+    height: inherit
 }
 
 .cookie-content p {
     color: #000000;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 300;
-    line-height: 25px
+    line-height: 26px
 }
 
 .cookie-content b {
     color: #000000;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 25px
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 26px
 }
 
 .cookie-content a {
     color: #041f35;
     font-weight: 300;
-    font-size: 15px;
-    line-height: 25px
+    font-size: 14px;
+    line-height: 26px
 }
 
 @media (width>=769px) {
