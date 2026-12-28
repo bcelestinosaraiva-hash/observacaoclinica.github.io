@@ -5,7 +5,25 @@
     <link>https://observacaoclinica.com/</link>
     <description>Informação médica confiável sobre saúde, doenças, nutrição e bem-estar.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:47:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:32:30 GMT</lastBuildDate>
+
+    <item>
+      <title>Como lavar a marmita no trabalho quando não há pia</title>
+      <link>https://observacaoclinica.com/saude/como-lavar-marmita-no-trabalho/</link>
+      <description>Como lavar a marmita no trabalho quando não há pia: veja o que levar na bolsa, como limpar o pote e o que fazer ao chegar em casa no fim do dia.</description>
+      <category>saude</category>
+      <pubDate>Mon, 28 Dec 2026 09:33:09 GMT</pubDate>
+      <guid>https://observacaoclinica.com/saude/como-lavar-marmita-no-trabalho/</guid>
+    </item>
+
+    <item>
+      <title>Descubra como usar corretamente os alimentos</title>
+      <link>https://observacaoclinica.com/nutricao/</link>
+      <description>Descubra como usar corretamente os alimentos: dicas de nutrição, alimentação saudável e cuidados essenciais para toda a família. Confira agora!</description>
+      <category>Nutrição</category>
+      <pubDate>Sun, 27 Dec 2026 06:58:26 GMT</pubDate>
+      <guid>https://observacaoclinica.com/nutricao/</guid>
+    </item>
 
     <item>
       <title>Pode congelar ovo cozido? Veja o que muda</title>
@@ -14,15 +32,6 @@
       <category>Nutrição</category>
       <pubDate>Sat, 26 Dec 2026 16:50:10 GMT</pubDate>
       <guid>https://observacaoclinica.com/nutricao/pode-congelar-ovo-cozido/</guid>
-    </item>
-
-    <item>
-      <title>Descubra como usar correctamente os alimentos</title>
-      <link>https://observacaoclinica.com/nutricao/</link>
-      <description>Descubra como usar corretamente os alimentos: dicas de nutrição, alimentação saudável e cuidados essenciais para toda a família. Confira agora!</description>
-      <category>Nutrição</category>
-      <pubDate>Sat, 26 Dec 2026 11:51:46 GMT</pubDate>
-      <guid>https://observacaoclinica.com/nutricao/</guid>
     </item>
 
     <item>
@@ -86,15 +95,6 @@
       <category>sono-e-descanso</category>
       <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
       <guid>https://observacaoclinica.com/sono-e-descanso/como-arrumar-a-mala-para-dormir-bem-em-viagem/</guid>
-    </item>
-
-    <item>
-      <title>Como dormir bem sem ar-condicionado nem ventilador</title>
-      <link>https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/</link>
-      <description>Veja como dormir bem sem ar-condicionado com ajustes simples no quarto, na roupa de cama e na rotina da noite, para enfrentar o calor.</description>
-      <category>sono-e-descanso</category>
-      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
-      <guid>https://observacaoclinica.com/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/</guid>
     </item>
   </channel>
 </rss>
