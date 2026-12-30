@@ -1,4 +1,5 @@
 const pages = [
+  { title: "Como manter a água fresca no trabalho sem geladeira", url: "/saude/agua-fresca-no-trabalho-sem-geladeira/", },
   { title: "Como lavar a marmita no trabalho quando não há pia", url: "/saude/como-lavar-marmita-no-trabalho/" },
   { title: "Pode congelar ovo cozido? Veja o que muda", url: "/nutricao/pode-congelar-ovo-cozido/", },
   { title: "Como organizar a geladeira para evitar contaminação", url: '/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/' },
@@ -16,7 +17,8 @@ const pages = [
   { title: "Como dormir bem sem ar-condicionado nem ventilador", url: "/sono-e-descanso/como-dormir-bem-sem-ar-condicionado/" },
   { title: "Como criar um quarto confortável para dormir", url: '/sono-e-descanso/quarto-confortavel-para-dormir/' },
   { title: "Como congelar mandioca descascada corretamente", url: "/nutricao/como-congelar-mandioca-descascada/" },
-  { title: "Como guardar lanche no trabalho sem geladeira", url: "/nutricao/como-guardar-lanche-trabalho-sem-geladeira/" }
+  { title: "Como guardar lanche no trabalho sem geladeira", url: "/nutricao/como-guardar-lanche-trabalho-sem-geladeira/" },
+  { title: "Água que ficou destampada durante a noite: pode beber?", url: "/saude/agua-destampada-durante-a-noite/", }
 ];
 
 // =====================================================
