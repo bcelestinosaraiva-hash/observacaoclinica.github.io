@@ -5,7 +5,34 @@
     <link>https://observacaoclinica.com/</link>
     <description>Informação médica confiável sobre saúde, doenças, nutrição e bem-estar.</description>
     <language>pt-PT</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:57:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:00:10 GMT</lastBuildDate>
+
+    <item>
+      <title>O que é alimento perecível? Exemplos e como conservar</title>
+      <link>https://observacaoclinica.com/nutricao/o-que-e-alimento-perecivel/</link>
+      <description>O que é alimento perecível? Veja exemplos do dia a dia, saiba diferenciar dos não perecíveis e aprenda como conservar cada um na sua cozinha.</description>
+      <category>Nutrição</category>
+      <pubDate>Thu, 31 Dec 2026 10:10:10 GMT</pubDate>
+      <guid>https://observacaoclinica.com/nutricao/o-que-e-alimento-perecivel/</guid>
+    </item>
+
+    <item>
+      <title>Como congelar banana da terra</title>
+      <link>https://observacaoclinica.com/nutricao/como-congelar-banana-da-terra/</link>
+      <description>Como congelar banana da terra crua, cozida ou em purê: aprenda a escolher, cortar, embalar, identificar e descongelar sem desperdício em casa.</description>
+      <category>Nutrição</category>
+      <pubDate>Thu, 31 Dec 2026 10:10:00 GMT</pubDate>
+      <guid>https://observacaoclinica.com/nutricao/como-congelar-banana-da-terra/</guid>
+    </item>
+
+    <item>
+      <title>Descubra como usar corretamente os alimentos</title>
+      <link>https://observacaoclinica.com/nutricao/</link>
+      <description>Descubra como usar corretamente os alimentos: dicas de nutrição, alimentação saudável e cuidados essenciais para toda a família. Confira agora!</description>
+      <category>Nutrição</category>
+      <pubDate>Thu, 31 Dec 2026 07:28:14 GMT</pubDate>
+      <guid>https://observacaoclinica.com/nutricao/</guid>
+    </item>
 
     <item>
       <title>Água que ficou destampada durante a noite: pode beber?</title>
@@ -32,15 +59,6 @@
       <category>saude</category>
       <pubDate>Mon, 28 Dec 2026 09:33:09 GMT</pubDate>
       <guid>https://observacaoclinica.com/saude/como-lavar-marmita-no-trabalho/</guid>
-    </item>
-
-    <item>
-      <title>Descubra como usar corretamente os alimentos</title>
-      <link>https://observacaoclinica.com/nutricao/</link>
-      <description>Descubra como usar corretamente os alimentos: dicas de nutrição, alimentação saudável e cuidados essenciais para toda a família. Confira agora!</description>
-      <category>Nutrição</category>
-      <pubDate>Sun, 27 Dec 2026 06:58:26 GMT</pubDate>
-      <guid>https://observacaoclinica.com/nutricao/</guid>
     </item>
 
     <item>
@@ -77,24 +95,6 @@
       <category>Nutrição</category>
       <pubDate>Wed, 23 Dec 2026 10:22:10 GMT</pubDate>
       <guid>https://observacaoclinica.com/nutricao/como-organizar-a-geladeira-para-evitar-contaminacao/</guid>
-    </item>
-
-    <item>
-      <title>Como lavar as mãos antes de cozinhar</title>
-      <link>https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/</link>
-      <description>Saiba como lavar as mãos antes de cozinhar com água e sabonete, passo a passo, e veja erros comuns e dicas para criar o hábito na sua rotina.</description>
-      <category>saude</category>
-      <pubDate>Mon, 21 Dec 2026 19:00:09 GMT</pubDate>
-      <guid>https://observacaoclinica.com/saude/como-lavar-as-maos-antes-de-cozinhar/</guid>
-    </item>
-
-    <item>
-      <title>Diagnóstico médico e de enfermagem: qual a diferença?</title>
-      <link>https://observacaoclinica.com/saude/diagnostico-medico-e-de-enfermagem/</link>
-      <description>Entenda a diferença entre diagnóstico médico e diagnóstico de enfermagem, o que cada um avalia e como isso aparece em um atendimento de saúde.</description>
-      <category>saude</category>
-      <pubDate>Mon, 21 Dec 2026 18:22:10 GMT</pubDate>
-      <guid>https://observacaoclinica.com/saude/diagnostico-medico-e-de-enfermagem/</guid>
     </item>
   </channel>
 </rss>

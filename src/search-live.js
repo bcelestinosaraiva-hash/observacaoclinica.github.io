@@ -1,4 +1,6 @@
 const pages = [
+  { title: "O que é alimento perecível? Exemplos e como conservar", url: "/nutricao/o-que-e-alimento-perecivel/", },
+  { title: "Como congelar banana da terra", url: "/nutricao/como-congelar-banana-da-terra/", },
   { title: "Como manter a água fresca no trabalho sem geladeira", url: "/saude/agua-fresca-no-trabalho-sem-geladeira/", },
   { title: "Como lavar a marmita no trabalho quando não há pia", url: "/saude/como-lavar-marmita-no-trabalho/" },
   { title: "Pode congelar ovo cozido? Veja o que muda", url: "/nutricao/pode-congelar-ovo-cozido/", },
